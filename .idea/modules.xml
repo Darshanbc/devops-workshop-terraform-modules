@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/../devops-workshop-infra/devops-workshop-infra.iml" filepath="$PROJECT_DIR$/../devops-workshop-infra/devops-workshop-infra.iml" />
+      <module fileurl="file://$PROJECT_DIR$/devops-workshop-terraform-modules.iml" filepath="$PROJECT_DIR$/devops-workshop-terraform-modules.iml" />
+    </modules>
+  </component>
+</project>
