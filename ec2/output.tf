@@ -8,3 +8,8 @@ output "private_key" {
   value       = tls_private_key.this.private_key_openssh
   sensitive   = true
 }
+
+output "iam_role_name" {
+  description = "Name of the Jenkins EC2 IAM role. Use this to attach additional policies."
+  value       = aws_iam_role.jenkins.name
+}
